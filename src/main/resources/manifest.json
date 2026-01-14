@@ -1,0 +1,17 @@
+{
+    "Group": "Azod",
+    "Name": "OpenableWardrobe",
+    "Version": "1.0.0",
+    "Description": "Ever wanted to store things in your wardrobe ? Now you can!",
+    "Authors": [
+        {
+            "Name": "azod"
+        }
+    ],
+    "Website": "https://legacy.curseforge.com/hytale/mods/openable-wardrobe",
+    "ServerVersion": "*",
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true
+}
